@@ -39,7 +39,7 @@ In terminal 1, start robot data zmq server
 ```
 cd gello_software
 conda activate polymetis
-python experiments/launch_nodes.py --robot=panda --robot-port=50051 --hostname=192.168.1.110 --robot-ip=192.168.1.111 --gripper-client-port=5002 robot-client-port=5001 --gripper-ip=192.168.1.111
+python experiments/launch_nodes.py --robot=panda --robot-port=50051 --hostname=192.168.1.110 --robot-ip=192.168.1.111 --gripper-client-port=5002 --robot-client-port=5001 --gripper-ip=192.168.1.111
 
 start camera servers if cameras exist
 ```
